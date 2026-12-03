@@ -1,63 +1,33 @@
-# Portfólio Digital - DSM
+### Café e Integração com a Turma
 
-## Sobre mim
+*Fotos do café, da turma e dos momentos de integração realizados na faculdade.*
 
-Meu nome é Eduardo Coutinho Tomazetto e sou estudante do curso de Desenvolvimento de Software Multiplataforma (DSM), na Fatec Indaiatuba - Faculdade de Tecnologia de Indaiatuba Dr. Archimedes Lammoglia.
 
-Este portfólio tem como objetivo registrar meu processo de aprendizagem durante o curso, apresentando minha trajetória, atividades, projetos e conhecimentos desenvolvidos ao longo da minha formação.
+Durante as primeiras semanas da faculdade, tivemos um momento de integração com a turma e alguns professores. Foi realizado um café em que os alunos puderam conversar, se conhecer melhor e ter um contato mais próximo com os professores.
 
-## Minha Trajetória
+Além do momento do café, também tivemos registros da turma reunida em sala durante atividades e apresentações. Foi uma experiência importante para começar a conhecer melhor meus colegas e o ambiente da faculdade.
 
-Desde pequeno sempre tive um vínculo forte com computadores, o que despertou em mim uma grande ambição de seguir uma carreira relacionada à tecnologia. No primeiro ano do ensino médio, tentei estudar programação por conta própria, mas acabei ficando um pouco perdido no processo.
+<img width="1200" height="1600" alt="WhatsApp Image 2026-09-16 at 10 18 25" src="https://github.com/user-attachments/assets/455697ba-71b4-4ea3-b40b-f616fe4f97dd" />
+<img width="1600" height="1200" alt="WhatsApp Image 2026-09-16 at 10 18 24 (2)" src="https://github.com/user-attachments/assets/c2530037-938e-4b0f-bb63-def2713e913a" />
+<img width="1200" height="1600" alt="WhatsApp Image 2026-09-16 at 10 18 27 (1)" src="https://github.com/user-attachments/assets/3548db63-45c0-4d39-836b-7cfae49403f6" />
 
-A partir da metade do segundo ano, ingressei no curso técnico de Informática para Internet, da FIEC Indaiatuba, cursando-o por um ano e meio e concluindo-o junto com o ensino médio. Depois disso, continuei buscando me aperfeiçoar e fui evoluindo aos poucos na área.
 
-Em novembro de 2025, consegui meu primeiro emprego como Técnico de Informática, cargo em que atuo até hoje.
+### Semana da Tecnologia
 
-## Formação
+Semana de desenvolvimento de projetos e apresentações.
 
-- Curso: Desenvolvimento de Software Multiplataforma (DSM)
-- Instituição: Fatec Indaiatuba - Faculdade de Tecnologia de Indaiatuba Dr. Archimedes Lammoglia
-- Período atual: 1º semestre
-- Ano: 2026
+<img width="900" height="1600" alt="WhatsApp Image 2026-10-09 at 10 49 52" src="https://github.com/user-attachments/assets/7defede3-85b7-4c8b-b191-09e15af3232a" />
 
-**Formação técnica:**
-- Curso Técnico em Informática para Internet - FIEC Indaiatuba (concluído junto com o ensino médio)
+### Apresentação de mini projetos e maquetes 1 SEMESTRE.
 
-## Perfil Acadêmico e Profissional
+<img width="1600" height="1204" alt="WhatsApp Image 2026-11-04 at 10 38 13" src="https://github.com/user-attachments/assets/4ffbaf1e-56c9-41d8-bb48-0f7bdaba184e" />
+<img width="1204" height="1600" alt="WhatsApp Image 2026-11-04 at 10 17 17" src="https://github.com/user-attachments/assets/5fb1c881-e373-4b03-b0ad-e49eb2ecb24e" />
 
-Sou estudante de Desenvolvimento de Software Multiplataforma (DSM) e atuo profissionalmente como Técnico de Informática desde novembro de 2025. Venho desenvolvendo conhecimentos na área de tecnologia, programação e desenvolvimento de software, unindo a vivência prática do trabalho ao aprendizado acadêmico.
+### Apresentação final do projeto PI.
 
-## Contatos
+FOTO FINAL 1 semestre.
+<img width="1600" height="1200" alt="WhatsApp Image 2026-11-26 at 11 21 11" src="https://github.com/user-attachments/assets/223e1ede-eac4-40a8-85a2-0c8c4df0a9dd" />
 
-- GitHub: EduCoutoo
-- E-mail: dudu.tomazetto@gmail.com
 
-## Conteúdos
-
-### Capítulo 1
-Avaliação de introdução à lógica de programação.
-
-### Capítulo 2
-Avaliação relacionados aos tópicos preliminares da programação.
-
-### Capítulo 3
-Estruturas de controle:
-- Estrutura sequencial
-- Estrutura de seleção
-- Estrutura de repetição
-## Tecnologias
-
-- Desenvolvimento Web
-- Git
-- GitHub
-- Python
-
-## Idiomas
-
-- Inglês: avançado/fluente
-- Espanhol: médio
-
-## Projetos
-
-Esta seção será atualizada durante o curso com novos projetos e atividades.
+### Palestra sobre IA & CIBERSEGURANÇA.
+<img width="1600" height="1200" alt="WhatsApp Image 2026-11-17 at 18 42 48" src="https://github.com/user-attachments/assets/5d6b60a5-1be5-40d6-8bf3-d88c96a60589" />
